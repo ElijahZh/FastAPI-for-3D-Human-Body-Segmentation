@@ -1,0 +1,73 @@
+# --- DEPENDENCIES & BUILD ARTIFACTS ---
+
+# Python
+# Byte-compiled / optimized / setuptools files
+__pycache__/
+*.py[cod]
+*$*py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+venv/
+env/
+.venv/
+eggs/
+*.egg-info/
+*.egg
+
+# Node.js
+# The main dependencies folder
+/frontend/node_modules
+/node_modules # In case it's generated at the root
+
+# Frontend build outputs
+/frontend/dist
+/frontend/build
+
+# --- EXCLUDED PACKAGES & CUSTOM DIRECTORIES ---
+
+# Custom Python Package (pointops)
+# This is a large package/module that should be managed via setup tools/requirements.
+# Exclude the directory relative to the project root.
+/backend/app/seg/pointops/
+
+# Custom upload/temporary file directories
+/uploads/
+/tmp_saved/
+
+# --- LOGS & MISCELLANEOUS ---
+
+# Environment variables (Crucial to exclude!)
+.env
+.env.*
+.flaskenv
+
+# Database secrets/local files
+*.sqlite
+*.sqlite3
+*.db
+
+# Alembic metadata (The .ini file should be committed, but sensitive directories might be excluded)
+alembic.ini
+
+# Log files and directories
+*.log
+log/
+fastapi_seg/backend.log
+tmp/
+
+# --- SYSTEM / OS Files ---
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+
+# --- LARGE BINARY FILES ---
+# Model Checkpoint: DO NOT COMMIT LARGE FILES
+# /backend/app/seg/checkpoint/pn2.pth.tar

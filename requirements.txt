@@ -1,0 +1,26 @@
+fastapi
+uvicorn[standard]
+
+# Pydantic & settings
+pydantic
+pydantic-settings
+pydantic-core
+typing-extensions
+
+# Database & ORM
+sqlmodel
+sqlalchemy
+alembic
+psycopg[binary]      # if you use PostgreSQL with postgresql+psycopg
+
+# Auth & security
+PyJWT
+passlib[bcrypt]
+python-multipart      # needed for Form/File uploads and OAuth2PasswordRequestForm
+
+# Email & templating
+emails
+jinja2
+
+# Starlette (FastAPI is built on top of it, but you import from starlette directly)
+starlette
